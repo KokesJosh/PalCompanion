@@ -1,0 +1,50 @@
+USE PalCompanion;
+
+LOAD DATA LOCAL INFILE 'Pals.csv'
+INTO TABLE Pals
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(PalID, PaldeckNumber, Name, PartnerSkill);
+
+LOAD DATA LOCAL INFILE 'Types.csv'
+INTO TABLE Types
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(TypeID, TypeName);
+
+LOAD DATA LOCAL INFILE 'WorkSuitabilities.csv'
+INTO TABLE WorkSuitabilities
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(SuitabilityID, SuitabilityName);
+
+LOAD DATA LOCAL INFILE 'ActiveSkills.csv'
+INTO TABLE ActiveSkills
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(SkillID, SkillName, TypeID, Power, Cooldown);
+
+LOAD DATA LOCAL INFILE 'PalTypes.csv'
+INTO TABLE PalTypes
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(PalID, TypeID);
+
+LOAD DATA LOCAL INFILE 'PalWorkSuitability.csv'
+INTO TABLE PalWorkSuitability
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(PalID, SuitabilityID, Level);
+
+LOAD DATA LOCAL INFILE 'PalSkills.csv'
+INTO TABLE PalSkills
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+(PalID, SkillID, LearnLevel);

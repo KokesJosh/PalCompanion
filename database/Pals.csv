@@ -1,0 +1,288 @@
+1,1,Lamball,Fluffy Shield
+2,2,Cattiva,Cat Helper
+3,3,Chikipi,Egg Layer
+4,4,Lifmunk,Lifmunk Recoil
+5,5,Fuack,Surfing Slam
+6,5B,Fuack Ignis,Fire Tackle
+7,6,Vixy,Dig Here!
+8,7,Celaray,Zephyr Glider
+9,7B,Celaray Lux,Jolt Glider
+10,8,Cremis,Fluffy Wool
+11,9,Croajiro,Leap Stance
+12,9B,Croajiro Noct,Shadow Stance
+13,10,Herbil,Herbil Pulse
+14,11,Teafant,Soothing Shower
+15,12,Gumoss,Logging Assistance
+16,13,Pupperai,Best Boy
+17,14,Clovee,Happy Clover
+18,15,Jolthog,Jolt Bomb
+19,15B,Jolthog Cryst,Cold Bomb
+20,16,Depresso,Caffeine Inoculation
+21,17,Pengullet,Pengullet Launcher
+22,17B,Pengullet Lux,Pengullet Lux Launcher
+23,18,Penking,Brave Sailor
+24,18B,Penking Lux,Unyielding Storm Commander
+25,19,Hoocrates,Dark Knowledge
+26,20,Melpaca,Pacapaca Wool
+27,21,Kingpaca,King of Muscles
+28,21B,Kingpaca Cryst,Coldhearted King
+29,22,Daedream,Dream Chaser
+30,23,Tanzee,Cheery Rifle
+31,23B,Tanzee Ignis,Chipper Chimp Gunfire
+32,24,Nox,Kuudere
+33,25,Flambelle,Magma Tears
+34,26,Rooby,Tiny Spark
+35,27,Mau,Gold Digger
+36,27B,Mau Cryst,Icy Whispers
+37,28,Rushoar,Hard Head
+38,29,Foxparks,Huggy Fire
+39,29B,Foxparks Cryst,Huggy Frost
+40,30,Killamari,Fried Squid
+41,30B,Killamari Primo,Fried Killamari
+42,31,Fuddler,Mining Assistance
+43,32,Eikthyrdeer,Guardian of the Forest
+44,32B,Eikthyrdeer Terra,Guardian of the Golden Forest
+45,33,Direhowl,Direhowl Rider
+46,34,Caprity,Berry Picker
+47,34B,Caprity Noct,Venom Picker
+48,35,Swee,Fluffy
+49,36,Sweepa,King of Fluff
+50,37,Turtacle,Spikey Carrier
+51,37B,Turtacle Terra,Shiny Hauler
+52,38,Hangyu,Flying Trapeze
+53,38B,Hangyu Cryst,Winter Trapeze
+54,39,Woolipop,Candy Pop
+55,39B,Woolipop Terra,Bitter Pop
+56,40,Mozzarina,Milk Maker
+57,41,Azurobe,Waterwing Dance
+58,41B,Azurobe Cryst,Icewing Dance
+59,42,Sparkit,Static Electricity
+60,43,Kelpsea,Aqua Spout
+61,43B,Kelpsea Ignis,Lava Spout
+62,44,Ribbuny,Happy-Go-Lucky Bunny
+63,44B,Ribbuny Botan,Ground 'n' Pound
+64,45,Jelliette,Jelliette Drop
+65,46,Jellroy,Jellroy Drop
+66,47,Amione,Magical Twin Powers
+67,48,Gloopie,Sticky Princess
+68,48B,Gloopie Primo,Cephalo-Princess
+69,49,Galeclaw,Galeclaw Glider
+70,50,Wispaw,Death-Cheating Feline
+71,51,Nitewing,Travel Companion
+72,52,Tombat,Ultrasonic Sensor
+73,53,Tocotoco,Eggbomb Launcher
+74,54,Univolt,Swift Deity
+75,54B,Univolt Cryst,Frigid Deity
+76,55,Gobfin,Angry Shark
+77,55B,Gobfin Ignis,Angry Shark
+78,56,Loupmoon,Dark Gleam Strike
+79,56B,Loupmoon Cryst,Frozen Gleam Strike
+80,57,Cawgnito,Eerie Nightstreaker
+81,58,Arsox,Warm Body
+82,59,Muffly,Fluffy Flutterer
+83,60,Bristla,Princess Gaze
+84,61,Cinnamoth,Mysterious Scales
+85,62,Puffolt,Crackle Booster
+86,63,Elphidran,Amicable Holy Dragon
+87,63B,Elphidran Aqua,Amicable Water Dragon
+88,64,Vanwyrm,Aerial Marauder
+89,64B,Vanwyrm Cryst,Aerial Marauder
+90,65,Felbat,Life Steal
+91,66,Vaelet,Purification of Gaia
+92,67,Beegarde,Worker Bee
+93,68,Elizabee,Queen Bee Command
+94,69,Lovander,Heart Drain
+95,70,Grintale,Glaring Cat's Eye
+96,71,Tarantriss,Tarantriss' Web
+97,72,Polapup,Rider of the Snowy Mountain
+98,72B,Polapup Terra,Snowy Mountain Slider
+99,73,Leezpunk,Too Cool to be Seen
+100,73B,Leezpunk Ignis,Too Cool to be Seen
+101,74,Gorirat,Full-Power Gorilla Mode
+102,74B,Gorirat Terra,Full-Power Gorilla Pound
+103,75,Surfent,Swift Swimmer
+104,75B,Surfent Terra,Sand Swimmer
+105,76,Robinquill,Grounded Archer
+106,76B,Robinquill Terra,Master Archer
+107,77,Flopie,Helper Bunny
+108,78,Wixen,Lord Fox
+109,78B,Wixen Noct,Black Fox Lord
+110,79,Katress,Mystical Black Magic
+111,79B,Katress Ignis,Blazing Black Magic
+112,80,Helzephyr,Wings of Death
+113,80B,Helzephyr Lux,Wings of Thunder
+114,81,Elgrove,Mother Nature's Menace
+115,81B,Elgrove Cryst,Father Winter's Threat
+116,82,Lunaris,Antigravity
+117,83,Fenglope,Wind and Clouds
+118,83B,Fenglope Lux,Stormcloud
+119,84,Dinossom,Fragrant Dragon
+120,84B,Dinossom Lux,Thunder Dragon
+121,85,Bushi,Brandish Blade
+122,85B,Bushi Noct,Void Blade
+123,86,Munchill,Icy Maw
+124,87,Mammorest,Gaia Crusher
+125,87B,Mammorest Cryst,Ice Crusher
+126,88,Finsider,Water Gun
+127,88B,Finsider Ignis,Ember Chamber
+128,89,Petallia,Blessing of the Flower Spirit
+129,89B,Petallia Ignis,Passion of the Flower Spirit
+130,90,Leafan,Selfless Discipline
+131,91,Incineram,Flameclaw Hunter
+132,91B,Incineram Noct,Darkclaw Hunter
+133,92,Dazzi,Lady of Lightning
+134,92B,Dazzi Noct,Lady of Dark Lightning
+135,93,Pyrin,Red Hare
+136,93B,Pyrin Noct,Black Hare
+137,94,Relaxaurus,Hungry Missile
+138,94B,Relaxaurus Lux,Missile Party
+139,95,Foxcicle,Aurora Guide
+140,96,Beakon,Thunderous
+141,96B,Beakon Cryst,Coldsnap
+142,97,Ghangler,Master of Darkness
+143,97B,Ghangler Ignis,Abyssal Celebrity Chef
+144,98,Rayhound,Lightning Shepherd
+145,98B,Rayhound Cryst,Snow Shepherd
+146,99,Menasting,Steel Scorpion
+147,99B,Menasting Terra,Golden Scorpion
+148,100,Needoll,Hug Me Please
+149,100B,Needoll Noct,Hug You So Much
+150,101,Reindrix,Cool Body
+151,102,Mossanda,Grenadier Panda
+152,102B,Mossanda Lux,Grenadier Panda
+153,103,Chillet,Wriggling Weasel
+154,103B,Chillet Ignis,Sparkling Weasel
+155,104,Ragnahawk,Flame Wing
+156,105,Moldron,Magma Overload
+157,105B,Moldron Cryst,Ice Overload
+158,106,Palumba,Samba Step
+159,107,Digtoise,Drill Crusher
+160,108,Broncherry,Love's First Blossom
+161,108B,Broncherry Aqua,Purity's Full Bloom
+162,109,Dumud,Soil Improver
+163,109B,Dumud Gild,Golden Harvest
+164,110,Braloha,Balmy Weather
+165,111,Kitsun,Wolf of the Sun
+166,111B,Kitsun Noct,Gloomhowl
+167,112,Blazehowl,Hellflame Lion
+168,112B,Blazehowl Noct,Darkflame Lion
+169,113,Warsect,Cast-Iron Shell
+170,113B,Warsect Terra,Fullmetal Shell
+171,114,Frostplume,Peacock Pounce
+172,115,Majex,Phantasmal Arcana
+173,116,Sibelyx,Silk Shroud
+174,116B,Sibelyx Primo,Gilded Shroud
+175,117,Maraith,Messenger of Death
+176,118,Shroomer,Rampant Spores
+177,118B,Shroomer Noct,Roiling Spores
+178,119,Icelyn,Witch's Icy Veil
+179,120,Gildra,Resurrection
+180,121,Jormuntide,Stormbringer Sea Dragon
+181,121B,Jormuntide Ignis,Stormbringer Lava Dragon
+182,122,Suzaku,Wings of Flame
+183,122B,Suzaku Aqua,Wings of Water
+184,123,Dazemu,Sand Sprint
+185,124,Quivern,Sky Dragon Affection
+186,124B,Quivern Botan,Grass Dragon Affection
+187,125,Lullu,Floral Boost
+188,126,Kikit,Sandball Soccer
+189,127,Yakumo,Birds of a Feather
+190,128,Skutlass,Fish Fillet
+191,128B,Skutlass Ignis,Seared Fish Fillet
+192,129,Reptyro,Ore-Loving Beast
+193,129B,Reptyro Cryst,Ice-Loving Beast
+194,130,Starryon,Night Dancer
+195,130B,Starryon Primo,Light Dancer
+196,131,Pierdon,Power Stone
+197,131B,Pierdon Cryst,Power Crystal
+198,132,Cryolinx,Dragon Hunter
+199,132B,Cryolinx Terra,Explosive Strength
+200,133,Snugloo,Invisible Eye
+201,134,Wumpo,Guardian of the Snowy Mountain
+202,134B,Wumpo Botan,Guardian of the South
+203,135,Sootseer,Grave Robber
+204,136,Carnibora,Entangling Tongue
+205,137,Blazamut,Magma Kaiser
+206,137B,Blazamut Ryu,Dragon Kaiser
+207,138,Dualith,Forest Laser
+208,138B,Dualith Noct,Corruption Laser
+209,139,Anubis,Guardian of the Desert
+210,140,Sekhmet,Desert Empress
+211,141,Prixter,Phantom Venom
+212,141B,Prixter Lux,Scorpion Longwave
+213,142,Tetroise,Masonry Archelon
+214,142B,Tetroise Primo,Stone-Chaser Archelon
+215,143,Nyafia,Shot-Nyan Mode
+216,144,Mimog,Master of Unlocking
+217,145,Xenovader,Unknown Invader
+218,146,Xenogard,Unknown Intruder
+219,147,Prunelia,Prayer for Abundant Harvest
+220,148,Nitemary,Soul Collector
+221,148B,Nitemary Botan,Soul Binder
+222,149,Smokie,"Dig, Smokie! Dig!"
+223,149B,Smokie Cryst,Cryo Instincts
+224,150,Omascul,Masquerade Dance
+225,151,Whalaska,Chilled Whale Cruiser
+226,151B,Whalaska Ignis,Cozy Whale Cruiser
+227,152,Verdash,Grassland Gymnast
+228,153,Splatterina,Blade of Uncontrolled Passion
+229,154,Gildane,Sandstorm's Blessing
+230,155,Dogen,Homeward Prayer
+231,156,Bulldosu,Yokozuna's Presence
+232,157,Celesdir,Blessing of Purification
+233,157B,Celesdir Noct,Blessing of Chaos
+234,158,Astegon,Black Ankylosaur
+235,159,Knocklem,Steel Guardian Mode
+236,159B,Knocklem Ignis,Iron Guardian Mode
+237,160,Silvegis,Aegis Shield
+238,161,Azurmane,Plasma Dash
+239,162,Valentail,Big Stretch
+240,163,Snock,Charging Shell
+241,163B,Snock Terra,Grounding Shell
+242,164,Souffline,Fuzzy Fairy
+243,165,Lapiron,Friend of Earth
+244,166,Hoodle,Void-Dweller
+245,167,Slowatt,Chillswitch
+246,168,Bakemi,Grinning Death
+247,169,Solmora,Charming Fish
+248,169B,Solmora Lux,Shocking Fish
+249,170,Lapure,Long-Sleeved Hurray
+250,171,Eidrolon,Liberated Pterosaur
+251,171B,Eidrolon Ignis,Resentful Pterosaur
+252,172,Dynamoff,Electro-Massage Incubation
+253,173,Tropicaw,Flower Dance
+254,174,Flaracle,Burning Future
+255,175,Ophydia,Glorious Mist
+256,176,Dupin,Trick-Loving Fluffle
+257,177,Roujay,Dark-Nester
+258,178,Venusa,Snake's Sagacity
+259,179,Mycora,Charming Spore
+260,180,Loomen,Lantern Enchantment
+261,181,Wistella,Hidden Dark Energy
+262,182,Solenne,Untainted Maiden
+263,183,Renjishi,Stage Combat
+264,184,Aegidron,Indestructible Fortress
+265,185,Grizzbolt,Yellow Tank
+266,186,Lyleen,Harvest Goddess
+267,186B,Lyleen Noct,Goddess of the Tranquil Light
+268,187,Orserk,Ferocious Thunder Dragon
+269,188,Faleris,Scorching Predator
+270,188B,Faleris Aqua,Tidal Predator
+271,189,Shadowbeak,Modified DNA
+272,190,Selyne,Celestial Darkness
+273,191,Bastigor,Blizzard Crash
+274,192,Shaolong,Azure Sovereign
+275,193,Silvance,Spore Stalwart
+276,194,Dandilord,Mist Stalwart
+277,195,Bellanoir,Nightmare Iris
+278,195B,Bellanoir Libero,Nightmare Stare
+279,196,Xenolord,Meteor Wings
+280,197,Hartalis,Sacred Barrier
+281,198,Paladius,Holy Knight of the Firmament
+282,199,Necromus,Dark Knight of the Abyss
+283,200,Frostallion,Icy Steed
+284,200B,Frostallion Noct,Black Steed
+285,201,Neptilius,Sentinel of the Great Sea
+286,202,Jetragon,Aerial Missile
+287,203,Panthalus,Resonant Guardian
+288,204,Astralym,Unknown

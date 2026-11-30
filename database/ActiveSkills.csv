@@ -1,0 +1,321 @@
+1,Absolute Frost,6,700,30
+2,Acid Rain,1,120,8
+3,Aegis Charge,7,600,30
+4,Air Blade,9,160,8
+5,Air Cannon,9,40,2
+6,All Range Thunder,5,500,24
+7,Antler Uppercut,9,90,4
+8,Apocalypse,8,400,20
+9,Aqua Blade,1,300,16
+10,Aqua Burst,1,200,12
+11,Aqua Gun,1,50,2
+12,Aqua Surge,1,500,24
+13,Aqua Tornado,1,800,40
+14,Astral Ray,8,500,24
+15,Beam Comet,7,700,30
+16,Beam Slash,7,450,20
+17,Beam Slicer,7,350,16
+18,Beckon Lightning,5,100,8
+19,Bee Quiet,3,300,16
+20,Blast Cannon,7,200,12
+21,Blast Punch,5,180,8
+22,Blazing Beam,7,700,30
+23,Blazing Horn,2,80,4
+24,Blizzard Claw,6,300,16
+25,Blizzard Spike,6,450,20
+26,Bog Blast,4,40,2
+27,Bolt Blink,5,600,30
+28,Botanical Smash,3,80,4
+29,Bountiful Protection,3,0,240
+30,Brawn Impact,2,600,30
+31,Bubble Blast,1,80,4
+32,Bubble Rain,1,200,12
+33,Bull Rush,3,250,12
+34,Cat Press,9,120,8
+35,Chaotic Spray,6,180,8
+36,Charge Cannon,7,400,20
+37,Chicken Rush,9,30,2
+38,Circle Vine,3,300,16
+39,Cloud Tempest,9,120,8
+40,Comet Barrage,7,450,20
+41,Comet Strike,7,180,8
+42,Cosmic Meteor,7,600,30
+43,Crash Dash,4,500,24
+44,Creeping Bubbles,1,200,12
+45,Cross Lightning,5,1,7
+46,Crosswind,3,500,24
+47,Crushing Punch,3,120,8
+48,Crystal Breath,6,160,8
+49,Crystal Wing,6,700,30
+50,Cube Press,4,600,30
+51,Curtain Splash,1,300,16
+52,Daring Flames,2,200,12
+53,Daring Shadowstorm,8,250,12
+54,Dark Arrow,8,120,8
+55,Dark Ball,8,50,2
+56,Dark Cannon,8,70,4
+57,Dark Charge,8,300,16
+58,Dark Laser,8,450,20
+59,Dark Nova,8,700,30
+60,Dark Root,8,700,30
+61,Dark Shot,8,40,2
+62,Dark Whisp,8,600,30
+63,Dark Wing,8,700,30
+64,Dash Kick,3,300,16
+65,Deep Breath,3,400,20
+66,Diamond Rain,6,600,30
+67,Divine Disaster,8,400,20
+68,Divine Disaster II,8,600,30
+69,Divine Wing,9,700,30
+70,Double Blizzard Spike,6,700,30
+71,Double Fang,9,40,2
+72,Double Fang (Dark),8,40,2
+73,Double Fang (Electric),5,40,2
+74,Double Fang (Ground),4,40,2
+75,Double Fang (Ice),6,40,2
+76,Dragon Breath,7,160,8
+77,Dragon Burst,7,80,4
+78,Dragon Cannon,7,40,2
+79,Dragon Meteor,7,600,30
+80,Earth Dash,4,250,12
+81,Earth Impact,4,300,16
+82,Electric Ball,5,100,8
+83,Emperor Slide,6,140,8
+84,Evil Slash,8,350,16
+85,Fierce Fang,9,50,2
+86,Fierce Fang (Dark),8,50,2
+87,Fierce Fang (Electric),5,50,2
+88,Fierce Fang (Ground),4,50,2
+89,Fierce Fang (Ice),6,50,2
+90,Fire Ball,2,600,30
+91,Fire Tackle,2,115,120
+92,Firefist Breathstorm,7,450,20
+93,Flame Breath,2,200,12
+94,Flame Cutter,2,700,30
+95,Flame Funnel,2,300,16
+96,Flame Wall,2,250,12
+97,Flame Waltz,8,450,20
+98,Flare Arrow,2,120,8
+99,Flare Storm,2,200,12
+100,Flare Twister,2,130,45
+101,Flower Stomp,3,550,24
+102,Fluffy Tackle,9,50,2
+103,Focus Shot,3,120,8
+104,Forceful Charge,4,400,20
+105,Freeze Wall,6,200,12
+106,Freezing Charge,6,120,8
+107,Frenzied Charge,8,100,15
+108,Frost Burst,6,400,20
+109,Frost Talon,6,300,16
+110,Frostcall,6,300,16
+111,Fuddler Tunneler,4,60,4
+112,Gale Claw,9,80,4
+113,Geyser Gush,1,600,30
+114,Giant Spore,3,700,30
+115,Giga Horn,4,250,12
+116,Glacial Impact,6,650,30
+117,Glacial Plunge,6,600,30
+118,Grand Breach,1,700,30
+119,Grass Tornado,3,200,12
+120,Ground Cutter,4,450,20
+121,Ground Pound,9,120,8
+122,Ground Smash,4,500,24
+123,Grudge Barrage,8,500,24
+124,Heavy Thunder Tank,5,550,24
+125,Hellfire Claw,2,200,12
+126,High Breach,6,600,30
+127,Holy Burst,9,700,30
+128,Holy Nova,9,700,30
+129,Holy Press,9,700,30
+130,Horn Burst,4,600,30
+131,Hydro Jet,1,40,2
+132,Hydro Laser,1,450,20
+133,Hydro Slicer,1,350,16
+134,Hydro Spin,1,160,8
+135,Iaigiri,2,160,8
+136,Ice Burst,6,600,30
+137,Ice Gale Strike,6,600,30
+138,Ice Laser,6,700,30
+139,Ice Missile,6,40,2
+140,Ice Spit,6,600,30
+141,Iceberg,6,120,8
+142,Icicle Bullet,6,250,12
+143,Icicle Cutter,6,80,4
+144,Icicle Line,6,300,16
+145,Ignis Blast,2,40,2
+146,Ignis Breath,2,160,8
+147,Ignis Charge,2,300,16
+148,Ignis Rage,2,500,24
+149,Ignis Slam,2,85,14
+150,Implode,9,300,16
+151,Intimidate,9,1,1
+152,Jumping Claw,8,80,4
+153,Jumping Stinger,4,350,16
+154,Kerauno,5,250,12
+155,Kingly Slam,9,200,12
+156,Konoha Flip,3,250,12
+157,Lantern Flame,8,650,30
+158,Lantern Sweep,1,450,20
+159,Lawn Bowling,3,400,20
+160,Leaping Roundhouse,3,250,12
+161,Lethal Laser,5,600,30
+162,Lethal Step,8,550,24
+163,Lightning Bolt,5,450,20
+164,Lightning Claw,5,150,8
+165,Lightning Dive,5,180,8
+166,Lightning Gale,5,120,8
+167,Lightning Streak,5,160,8
+168,Lightning Strike,5,300,16
+169,Lock-on Laser,5,140,8
+170,Lock-On Lunge,8,300,15
+171,Lotus Bloom,3,700,30
+172,Maelstrom,1,500,24
+173,Magma Laser,2,700,30
+174,Magma Serpent,2,400,20
+175,Magma Spit,2,600,30
+176,Magna Crush,7,700,30
+177,Megaton Implode,9,1200,60
+178,Meteorain,7,700,30
+179,Missile Burst,4,700,30
+180,Moonlight Beam,9,600,30
+181,Multicutter,3,160,8
+182,Mummy Rush,8,500,24
+183,Muscle Slam,3,120,8
+184,Mystic Whirlwind,7,150,8
+185,Needle Spear,3,120,8
+186,Nightmare Ball,8,300,16
+187,Nightmare Bloom,8,600,30
+188,Nightmare Ray,8,600,30
+189,Ocular Rush,8,60,1
+190,Omega Laser,7,700,30
+191,Pal Blast,9,450,20
+192,Persistent Slash,4,90,4
+193,Phantom Peck,8,70,4
+194,Phoenix Flare,2,320,16
+195,Phoenix Tide,1,320,16
+196,Plasma Funnel,5,120,8
+197,Poison Blast,8,30,2
+198,Poison Fog,8,0,30
+199,Poison Promenade,8,700,30
+200,Poison Scatter,8,600,30
+201,Poison Shower,8,160,8
+202,Polykeraunos,5,600,30
+203,Power Bomb,9,120,8
+204,Power Shot,9,80,4
+205,Predator Blast,9,200,20
+206,Predator Mark,9,180,20
+207,Predator Surge,9,100,20
+208,Psycho Gravity,8,700,35
+209,Punch,9,12,1
+210,Punch Flurry,9,40,2
+211,Purifying Light,9,250,100
+212,Radiant Barrage,9,700,30
+213,Raging Bull Rush,3,650,30
+214,Raging Flame Wave,2,650,30
+215,Raging Snow Rush,6,650,30
+216,Raid Cutter,3,400,20
+217,Rapid Kick,3,250,12
+218,Reckless Charge,4,60,4
+219,Reflect Leaf,3,400,20
+220,Rock Lance,4,400,20
+221,Rockburst,4,300,16
+222,Rocket Arm,4,600,30
+223,Rocket Slam,7,80,4
+224,Rocky Impact,4,600,30
+225,Rolling Scratch,4,400,20
+226,Roly Poly,9,40,2
+227,Root Cannon,3,700,30
+228,Royal Step,9,800,30
+229,Rush Beak,2,200,12
+230,Sacred Rain,9,800,30
+231,Sand Tornado,4,200,12
+232,Sand Twister,4,500,24
+233,Satellite Bit,7,400,20
+234,Scorching Lantern Sweep,2,450,20
+235,Seed Machine Gun,3,80,4
+236,Seed Mine,3,120,8
+237,Seigetsu Blade,9,350,16
+238,Seigetsu Flash,9,700,30
+239,Servant Call,8,300,10
+240,Shadow Burst,8,80,4
+241,Shell Charge,5,500,24
+242,Shell Spin,4,120,8
+243,Shockwave,5,80,4
+244,Silver Steed,9,700,30
+245,Slime Press (Dark),8,50,1
+246,Slime Press (Fire),2,50,1
+247,Slime Press (Grass),3,50,1
+248,Slime Press (Neutral),9,50,1
+249,Slime Press (Rainbow),9,100,1
+250,Slime Press (Water),1,50,1
+251,Slither Slam,1,400,20
+252,Smoke Jet,1,120,8
+253,Snow Bowling,6,400,20
+254,Snow Claw,6,160,8
+255,Snow Rush,6,250,12
+256,Solar Blast,3,450,20
+257,Somersault Scratch,4,300,16
+258,Soul Drain,8,400,20
+259,Spark Blast,5,50,2
+260,Spear Thrust,9,700,30
+261,Spine Vine,3,250,12
+262,Spinning Roundhouse,4,300,16
+263,Spinning Staff,3,160,8
+264,Spirit Dash,8,300,16
+265,Spirit Fire,2,80,4
+266,Spirit Flame,8,200,12
+267,Splash,1,160,8
+268,Splash Tackle,1,250,12
+269,Spore Burst,3,800,30
+270,Star Mine,9,400,20
+271,Stone Blast,4,80,4
+272,Stone Cannon,4,120,8
+273,Stone Claw,4,300,16
+274,Sumo Stomp,4,550,24
+275,Surfing Slam,1,100,120
+276,Sword Charge,9,80,2
+277,Tail Slash,7,550,24
+278,Tempest Blizzard,6,200,12
+279,Thalassonic Laser,1,700,30
+280,Thunder Rail,5,600,30
+281,Thunder Rain,5,400,20
+282,Thunder Spear,5,40,2
+283,Thunder Tempest,5,300,16
+284,Thunder Uppercut,5,600,30
+285,Thunderslide,5,400,20
+286,Thunderstorm,5,600,30
+287,Tidal Charge,1,400,20
+288,Tornado Attack,9,80,4
+289,Torrential Blast,1,250,12
+290,Toxic Dance,8,800,30
+291,Tri-Lightning,5,200,12
+292,Trickster Show,2,700,30
+293,Trigger Happy,1,300,16
+294,TriSpark,5,250,12
+295,Twin Spears,8,700,30
+296,Umbral Surge,8,60,4
+297,Upper Smash,8,350,16
+298,Use Weapon,9,50,5
+299,Volcanic Burst,2,300,16
+300,Volcanic Fang,2,400,20
+301,Volcanic Rain,2,450,20
+302,Webstrike Impact,8,250,12
+303,Wholehearted Stance,9,450,20
+304,Wind Barrier,3,60,60
+305,Wind Burst,3,600,30
+306,Wind Cutter,3,40,2
+307,Wind Edge,3,200,12
+308,Winged Assault,9,70,1
+309,Azure Dracoflare,7,600,30
+310,Black Quilled Ballet,8,500,24
+311,Celestial Vortex,1,700,30
+312,Double Fang (Fire),2,40,2
+313,Fierce Fang (Fire),2,50,2
+314,Flash Charge,5,500,24
+315,Frozen Press,6,400,20
+316,Hydra Charge,1,500,24
+317,Lightning Smash,5,300,16
+318,Mud Horn,4,120,8
+319,Nightmare Claw,8,400,20
+320,Rumble Combo,4,300,16
+321,Spectral Steed,8,450,20
