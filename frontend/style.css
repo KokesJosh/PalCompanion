@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+/* Search form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+}
+
+input, select {
+    padding: 12px;
+    font-size: 16px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Results */
+
+.results {
+    margin-top: 30px;
+}
+
+.pal-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 12px;
+
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.pal-card h3 {
+    margin-top: 0;
+}
+
+/* Results section */
+.results {
+    margin-top: 30px;
+}
+
+.pal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Individual result card */
+.pal-card {
+    display: flex;
+    align-items: center;
+
+    padding: 16px 20px;
+    background-color: #ffffff;
+
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+}
+
+.pal-icon {
+    font-size: 20px;
+    margin-right: 24px;
+    filter: grayscale(100%);
+}
+
+/* Pal information */
+.pal-info {
+    flex: 1;
+}
+
+.pal-info h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.pal-info p {
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Suitability level badge */
+.pal-level {
+    padding: 4px 10px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Higher suitability */
+.level-high {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* Lower suitability */
+.level-low {
+    background-color: #f1f1f1;
+    color: #111827;
+}
