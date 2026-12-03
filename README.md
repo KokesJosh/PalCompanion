@@ -49,28 +49,6 @@ npm start
 
 Open **http://127.0.0.1:3000** in your browser. Stop the server with Ctrl+C. During development, `npm run dev` restarts it when you edit the backend. Refresh the browser to pick up HTML, CSS, or browser JavaScript edits.
 
-## Trace a search through the code
-
-1. Open the site. Express serves `frontend/index.html`. The browser follows its CSS and JavaScript references. Once the browser runs `script.js`, `loadFilters()` requests `GET /api/filters` and fills each dropdown with names and IDs from MySQL.
-2. Enter **Lamball** and select **Neutral** and **Handiwork**. The submit listener in `script.js` reads the form, creates a query string with `URLSearchParams`, and calls `fetch()`. The request is `GET /api/pals?name=Lamball&typeId=9&suitabilityId=5`.
-3. Express matches `/api/pals` to the function registered by `app.get()` in `backend/server.ts`. HTTP query parameters arrive as strings. The handler checks the inputs, converts the dropdown IDs to numbers, and calls `searchPals()`.
-4. In `backend/pals.ts`, `searchPals()` builds the selected SQL conditions. Each `?` corresponds to the next entry in the values array. For this request the values are `["Lamball", 9, 5]`. The MySQL driver sends the SQL and its values using a prepared statement.
-5. MySQL returns rows. `searchPals()` groups them by `PalID`, and Express sends the resulting array as JSON. In the browser, `getJson()` reads that JSON and `makeCard()` copies the card template, fills in text, and displays **Level 1**.
-
-For that search, the API returns this JSON.
-
-```json
-[
-  {
-    "id": 1,
-    "paldeckNumber": "1",
-    "name": "Lamball",
-    "types": ["Neutral"],
-    "work": [{ "name": "Handiwork", "level": 1 }]
-  }
-]
-```
-
 ## What each part does
 
 | Location | Responsibility |
@@ -93,18 +71,5 @@ For that search, the API returns this JSON.
 **One card per Pal.** A Pal with two elements and three jobs can yield six joined rows. A TypeScript `Map` keyed by `PalID` collects each distinct element and job into one result. The `LEFT JOIN`s preserve Pals with missing relationships, so Astralym still appears in a name search even though it has no listed job.
 
 **Filter behavior.** Name matching is case-insensitive and accepts a literal substring. The element filter uses `EXISTS`, so selecting either element of a dual-type Pal still displays both. Selecting a job includes only Pals with that job and sorts the results by level, highest first. With the work dropdown left on **All Suitabilities**, cards list every recorded job and the results sort by Pal name.
-
-## Try the API without the form
-
-Once the server is running, open these paths on `http://127.0.0.1:3000` to see what the browser receives.
-
-| Request | Expected result |
-| --- | --- |
-| `/api/filters` | Two arrays named `types` and `suitabilities`, each containing `{ id, name }` objects. |
-| `/api/pals?name=Lamball&typeId=9&suitabilityId=5` | One Lamball with Handiwork level 1. |
-| `/api/pals?name=Fuack%20Ignis&typeId=1` | Fuack Ignis with both Fire and Water listed. |
-| `/api/pals?name=Astralym` | One Pal with an empty `work` array. |
-| `/api/pals?name=Lamball&typeId=2` | HTTP 200 with `[]`. Lamball does not match Fire. |
-| `/api/pals?typeId=abc` | HTTP 400 and a JSON message explaining the invalid filter. |
 
 A page showing a database error after startup means the server terminal is the place to look for the underlying MySQL message. If the startup check fails with “Access denied” or “Unknown database”, check the account, password, and database name in `.env`. If the connection is refused, check that the MySQL service is running at the configured host and port.
