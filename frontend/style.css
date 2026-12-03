@@ -53,6 +53,11 @@ button:hover {
     background: #1d4ed8;
 }
 
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
 /* Results */
 
 .results {
@@ -126,16 +131,7 @@ button:hover {
 
     font-size: 12px;
     font-weight: 600;
-}
-
-/* Higher suitability */
-.level-high {
+    white-space: nowrap;
     background-color: #dcfce7;
     color: #15803d;
-}
-
-/* Lower suitability */
-.level-low {
-    background-color: #f1f1f1;
-    color: #111827;
 }
